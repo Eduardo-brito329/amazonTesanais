@@ -1,0 +1,395 @@
+/* Reset e Estilos Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff9e6; /* Creme como cor de fundo */
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  /* Cores principais */
+  :root {
+    --verde-musgo: #4a6b3d;
+    --bordo: #6d1a1a;
+    --bege: #f5e8d0;
+    --creme: #fff9e6;
+    --dourado: #d4af37;
+    --azul-escuro: #2c3e50; /* Mantido para contrastes */
+    --amarelo: #d4af37; /* Agora usando o dourado */
+    --vermelho: #6d1a1a; /* Agora usando o bordô */
+    --azul: #3498db; /* Mantido para elementos que precisam de azul */
+    --verde: #4a6b3d; /* Agora usando o verde-musgo */
+    --cinza-claro: #f5e8d0; /* Agora usando o bege */
+    --cinza-texto: #5a5a5a; /* Ajustado para melhor contraste */
+  }
+  
+  /* Header */
+  .brand-header {
+    background-color: var(--verde-musgo); /* Verde-musgo no cabeçalho */
+    color: var(--creme); /* Texto em creme */
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+  }
+  
+  .brand-header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--dourado); /* Dourado para o título */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+  }
+  
+  /* Barra de busca */
+  .search-container {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 30%;
+    min-width: 250px;
+  }
+  
+  .search-box {
+    display: flex;
+    width: 100%;
+  }
+  
+  .search-box input {
+    flex: 1;
+    padding: 0.6rem 1rem;
+    border: none;
+    border-radius: 25px 0 0 25px;
+    font-size: 0.9rem;
+    outline: none;
+    background-color: var(--bege); /* Bege como fundo do input */
+  }
+  
+  .search-box button {
+    background-color: var(--bordo); /* Bordô no botão */
+    color: var(--creme); /* Texto em creme */
+    border: none;
+    border-radius: 0 25px 25px 0;
+    padding: 0 1.2rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .search-box button:hover {
+    background-color: #5a1414; /* Tom mais escuro de bordô */
+  }
+  
+  /* Navegação */
+  .nav-panel__nav-links {
+    display: flex;
+    gap: 1.5rem;
+  }
+  
+  .nav-panel__nav-links a {
+    color: var(--creme); /* Texto em creme */
+    color: #2c3e50;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+    padding: 0.5rem 0;
+    position: relative;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+  }
+  
+  .nav-panel__nav-links a:hover {
+    color: var(--dourado); /* Dourado no hover */
+  }
+  
+  .nav-panel__nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--dourado); /* Dourado na linha */
+    transition: width 0.3s;
+  }
+  
+  .nav-panel__nav-links a:hover::after {
+    width: 100%;
+  }
+  
+  .nav-item a{
+      color: var(--creme);
+      text-decoration: none;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+      position: relative;
+      padding: 4px;
+      display: block;
+    width: calc(100% - 2rem);
+    margin: 0 1rem 0.5rem;
+    padding: 0.5rem;
+    background-color: var(--dourado); /* Botão em dourado */
+    border-radius: 8px;
+  }
+  
+  .nav-item a:hover {
+    color: #FFD700; /* Dourado */
+  }
+  
+  
+  /* Carrossel */
+  .carousel-container {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    max-width: 100%;
+    margin: 0 auto;
+    height: 400px;
+  }
+  
+  .carousel {
+    display: flex;
+    transition: transform 1s ease-in-out;
+    height: 100%;
+  }
+  
+  .carousel img {
+    width: 100%;
+    flex-shrink: 0;
+    object-fit: cover;
+  }
+
+  .carousel-item img {
+    height: 400px; /* Ajuste a altura conforme necessário */
+    object-fit: cover; /* Mantém a proporção sem distorcer */
+    width: 100%;
+}
+  
+  /* Vitrine de Produtos */
+
+  h2 {
+    text-align: center;
+}
+
+  .categoria {
+    text-align: center; /* Centraliza o título */
+    margin-bottom: 30px; /* Adiciona espaçamento abaixo da categoria */
+  }
+  
+  .categoria h2 {
+    font-size: 24px; /* Ajuste o tamanho da fonte conforme necessário */
+    margin-bottom: 20px; /* Adiciona espaçamento abaixo do título */
+  }
+  
+  .produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+  }
+
+  .vitrine-container {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: var(--creme); /* Fundo creme */
+    
+  }
+  
+  .vitrine-container h2 {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    font-size: 2rem;
+    color: var(--verde-musgo); /* Texto em verde-musgo */
+    position: relative;
+    font-family: 'Montserrat', sans-serif;
+  }
+  
+  .vitrine-container h2::after {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 4px;
+    background: var(--dourado); /* Linha em dourado */
+    margin: 0.8rem auto;
+  }
+  
+  .produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+  }
+  
+  .produto {
+    background: var(--bege); /* Fundo bege */
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-top: 3px solid var(--verde-musgo); /* Borda em verde-musgo */
+  }
+  
+  .produto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  .produto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid var(--verde-musgo); /* Borda em verde-musgo */
+  }
+  
+  .produto h3 {
+    padding: 1rem 1rem 0.5rem;
+    font-size: 1.2rem;
+    color: var(--bordo); /* Texto em bordô */
+  }
+  
+  .produto p {
+    padding: 0 1rem;
+    color: var(--cinza-texto);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+  }
+  
+  .preco {
+    display: block;
+    padding: 0 1rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--bordo); /* Preço em bordô */
+    margin: 0.8rem 0;
+  }
+  
+  .btn-comprar {
+    display: block;
+    width: calc(100% - 2rem);
+    margin: 0 1rem 1rem;
+    padding: 0.8rem;
+    background-color: var(--dourado); /* Botão em dourado */
+    color: var(--bordo); /* Texto em bordô */
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .btn-comprar:hover {
+    background-color: #c19b2e; /* Tom mais escuro de dourado */
+  }
+  
+  /* Footer */
+  footer {
+    background-color: var(--verde-musgo); /* Verde-musgo no rodapé */
+    color: var(--creme); /* Texto em creme */
+    padding: 2.5rem 2rem;
+    margin-top: 3rem;
+    text-align: center;
+  }
+  
+  .company-info {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1rem 0;
+    font-size: 0.9rem;
+    line-height: 1.8;
+    color: var(--bege); /* Texto em bege */
+  }
+  
+  footer p {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    font-size: 0.9rem;
+    color: var(--dourado); /* Texto em dourado */
+  }
+  
+  /* Responsividade */
+  @media (max-width: 992px) {
+    .brand-header {
+      flex-wrap: wrap;
+      padding-bottom: 4rem;
+    }
+    
+    .search-container {
+      order: 3;
+      width: 80%;
+      top: 80%;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    
+    .nav-panel {
+      order: 2;
+      width: 100%;
+      margin-top: 1rem;
+    }
+    
+    .nav-panel__nav-links {
+      justify-content: center;
+    }
+    
+    .user-access {
+      order: 1;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .brand-header {
+      flex-direction: column;
+      gap: 1rem;
+      padding: 1rem;
+      padding-bottom: 4rem;
+    }
+    
+    .nav-panel__nav-links {
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    
+    .brand-logo {
+      margin: 1.5rem;
+      padding: 1.5rem;
+    }
+    
+    .brand-logo-line {
+      font-size: 1.8rem;
+    }
+    
+    .carousel-container {
+      height: 300px;
+    }
+    
+    .vitrine-container {
+      padding: 2rem 1rem;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .brand-header h1 {
+      font-size: 1.5rem;
+    }
+    
+    .carousel-container {
+      height: 250px;
+    }
+  }
+  

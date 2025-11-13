@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8e1;
+    color: #333;
+  }
+  
+  .topo {
+    background-color: #4a6b3d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .produto-container {
+    padding: 20px;
+    max-width: 1000px;
+    margin: auto;
+  }
+  
+  .produto-detalhes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 40px;
+  }
+  
+  .produto-detalhes img {
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+  }
+  
+  .produto-info {
+    flex: 1;
+  }
+  
+  .produto-info h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+  }
+  
+  .preco {
+    display: block;
+    padding: 0 1rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color:#5a1414; /* Preço em bordô */
+    margin: 0.8rem 0;
+  }
+  
+  .produto-info button {
+    padding: 10px 20px;
+    background-color: #ffca28;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+  }
+  
+  .produto-info button:hover {
+    background-color: #fdd835;
+  }
+  
+  .descricao {
+    margin-bottom: 40px;
+  }
+  
+  .descricao ul {
+    list-style: square;
+    padding-left: 20px;
+  }
+  
+  .outros-produtos {
+    margin-bottom: 50px;
+  }
+  
+  .produtos-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .produto-card {
+    background-color: #fff;
+    padding: 10px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ddd;
+    text-align: center;
+  }
+  
+  .produto-card img {
+    width: 100%;
+    border-radius: 8px;
+  }
+  
+  .produto-card a {
+    display: inline-block;
+    margin-top: 8px;
+    color: #4caf50;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .produto-card a:hover {
+    text-decoration: underline;
+  }
+  
+  .rodape {
+    text-align: center;
+    padding: 15px;
+    background-color: #eee;
+  }
+
+  footer {
+    background-color:#4a6b3d;
+    color:#fff9e6; /* Texto em creme */
+    padding: 2.5rem 2rem;
+    margin-top: 3rem;
+    text-align: center;
+  }
+
+  .company-info {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1rem 0;
+    font-size: 0.9rem;
+    line-height: 1.8;
+    color: var(--bege); /* Texto em bege */
+  }
+  
+  footer p {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    font-size: 0.9rem;
+    color: var(--dourado); /* Texto em dourado */
+  }
+  
